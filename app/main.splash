@@ -1,0 +1,4 @@
+module warehouse
+use inventory as stock
+use operations
+fn main() -> Int { return stock.quote() }
