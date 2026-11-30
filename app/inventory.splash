@@ -1,3 +1,3 @@
 module inventory
-fn quote() -> Int { return 100 }
+fn quote() -> Int { return 101 }
 fn reserve() needs DB.write {}
